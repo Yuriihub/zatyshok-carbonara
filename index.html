@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Паста Карбонара — склад та сертифікати</title>
+<style>
+  body { margin: 0; background: #fbf7f1; color: #22180f; font: 16px/1.5 Arial, Helvetica, sans-serif; }
+  header { background: #6B4226; color: #fff; padding: 20px 16px; }
+  header p { margin: 0; opacity: .85; font-size: 14px; }
+  h1 { margin: 6px 0; font-size: 26px; line-height: 1.15; }
+  main { max-width: 680px; margin: 0 auto; padding: 8px 16px 24px; }
+  section { background: #fff; border: 1px solid #e8dccd; border-radius: 12px; padding: 14px 16px; margin: 14px 0; }
+  h2 { margin: 0 0 10px; font-size: 19px; color: #6B4226; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { padding: 7px 4px; border-bottom: 1px solid #eee3d6; text-align: left; vertical-align: top; }
+  th { font-size: 13px; color: #6d5d4f; font-weight: normal; }
+  td.r, th.r { text-align: right; white-space: nowrap; }
+  .until { color: #b00000; font-weight: bold; }
+  .status { display: inline-block; padding: 5px 12px; border-radius: 20px; font-weight: bold; border: 2px solid; margin-bottom: 8px; }
+  .ok { color: #2f6b2f; } .bad { color: #b00000; }
+  .allergen { font-weight: bold; }
+  .tags span { display: inline-block; background: #fde7e4; color: #b00000; font-weight: bold; padding: 4px 10px; border-radius: 14px; margin: 6px 6px 0 0; font-size: 14px; }
+  .note { color: #6d5d4f; font-size: 13px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  footer { text-align: center; color: #6d5d4f; font-size: 13px; padding: 0 16px 24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <p>Ресторан «Затишок» · склад та сертифікати</p>
+  <h1>Паста Карбонара класична з беконом та пармезаном</h1>
+  <p>Маса нетто 280 г · технологічна карта № 5/2026</p>
+</header>
+
+<main>
+  <section>
+    <h2>Ваша партія</h2>
+    <div id="status" class="status ok">Перевірка терміну…</div>
+    <table>
+      <tr><td>Виготовлено</td><td class="r" id="made">—</td></tr>
+      <tr><td>Вжити до</td><td class="r until" id="until">—</td></tr>
+      <tr><td>Термін придатності</td><td class="r" id="shelf">—</td></tr>
+      <tr><td>Умови зберігання</td><td class="r">+2…+6 °C</td></tr>
+      <tr><td>Номер партії</td><td class="r" id="lot">—</td></tr>
+      <tr><td>Кухар</td><td class="r">Сущенко В.</td></tr>
+    </table>
+    <p class="note">Дату виготовлення й термін придатності закодовано в QR-коді етикетки, тому сторінка показує дані саме вашого контейнера.</p>
+  </section>
+
+  <section>
+    <h2>Склад</h2>
+    <table>
+      <tr><td><span class="allergen">Спагеті з твердих сортів пшениці</span> (глютен)</td><td class="r">80 г</td></tr>
+      <tr><td>Бекон сирокопчений</td><td class="r">49 г</td></tr>
+      <tr><td><span class="allergen">Яйце куряче</span></td><td class="r">48 г</td></tr>
+      <tr><td><span class="allergen">Сир Пармезан</span> (молоко, лактоза)</td><td class="r">25 г</td></tr>
+      <tr><td>Олія оливкова Extra Virgin</td><td class="r">5 г</td></tr>
+      <tr><td>Перець чорний мелений</td><td class="r">1 г</td></tr>
+      <tr><td>Сіль кухонна</td><td class="r">1 г</td></tr>
+    </table>
+    <p class="note">Маса сировини нетто на 1 порцію. Алергени виділено жирним.</p>
+    <div class="tags">Алергени: <span>Глютен</span><span>Яйця</span><span>Молоко</span></div>
+  </section>
+
+  <section>
+    <h2>Харчова та енергетична цінність</h2>
+    <table>
+      <tr><th>Показник</th><th class="r">На 100 г</th><th class="r">На порцію 280 г</th></tr>
+      <tr><td>Білки</td><td class="r">12,8 г</td><td class="r">35,8 г</td></tr>
+      <tr><td>Жири</td><td class="r">14,6 г</td><td class="r">40,8 г</td></tr>
+      <tr><td>Вуглеводи</td><td class="r">20,5 г</td><td class="r">57,5 г</td></tr>
+      <tr><td>Енергетична цінність</td><td class="r">264 ккал</td><td class="r">740 ккал</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Зберігання та розігрівання</h2>
+    <ul>
+      <li>Зберігати в холодильнику при +2…+6 °C не довше 6 годин з моменту виготовлення.</li>
+      <li>Перед вживанням прогріти до +75 °C у центрі продукту (мікрохвильова піч, 1,5–2 хв, перемішавши посередині).</li>
+      <li>Повторно не заморожувати й не розігрівати.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Сертифікати та безпечність</h2>
+    <ul>
+      <li><b>Технологічна карта № 5/2026</b> — рецептуру, технологію, вимоги до якості та терміни зберігання затверджено в ресторані «Затишок».</li>
+      <li><b>Система НАССР, 3 критичні контрольні точки:</b> ККТ-1 — зберігання сировини при t ≤ +4 °C; ККТ-2 — санітарна обробка яєць, експозиція ≥ 5 хв; ККТ-3 — температура в центрі страви ≥ +75 °C. Результати контролю записано в журнали партії.</li>
+      <li><b>Документи постачальників сировини</b> — декларації виробника, ветеринарні документи на яйця та бекон, документи про якість сиру й макаронних виробів зберігаються в закладі та надаються на вимогу споживача.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>Навчальний проєкт: ЛПР16, дисципліна «Інформаційні технології», група ФМБ 40, Сущенко Володимир. Ресторан «Затишок» — вигаданий заклад.</footer>
+
+<script>
+  // Дані партії беруться з посилання QR-коду: ?b=РРРРММДДггхх-години  (напр. ?b=202612031200-6)
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function fmt(d) { return pad(d.getDate()) + '.' + pad(d.getMonth() + 1) + '.' + d.getFullYear() + ', ' + pad(d.getHours()) + ':' + pad(d.getMinutes()); }
+  var code = new URLSearchParams(location.search).get('b') || location.hash.replace(/^#b?-?/, '');
+  var m = /^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})-(\d{1,3})$/.exec(code || '');
+  var p = m ? m.slice(1).map(Number) : [2026, 12, 3, 12, 0, 6];
+  var made = new Date(p[0], p[1] - 1, p[2], p[3], p[4]);
+  var until = new Date(made.getTime() + p[5] * 3600000);
+  document.getElementById('made').textContent = fmt(made);
+  document.getElementById('until').textContent = fmt(until);
+  document.getElementById('shelf').textContent = p[5] + ' год';
+  document.getElementById('lot').textContent = pad(p[2]) + pad(p[1]) + '-' + pad(p[3]) + pad(p[4]);
+  var ok = Date.now() <= until.getTime();
+  var st = document.getElementById('status');
+  st.textContent = ok ? 'Придатна до споживання' : 'Термін придатності минув — не вживати';
+  st.className = 'status ' + (ok ? 'ok' : 'bad');
+</script>
+</body>
+</html>
